@@ -1,0 +1,4 @@
+com\bhanu\AppTest.class
+com\bhanu\service\BookServiceTest.class
+com\bhanu\controller\BookControllerTest.class
+com\bhanu\repository\BookRepositoryTest.class
