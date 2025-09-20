@@ -1,6 +1,5 @@
 book-search-engine
 
-===
 
 Learning Objectives
 
